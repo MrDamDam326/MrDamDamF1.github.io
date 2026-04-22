@@ -1,0 +1,595 @@
+
+*{
+    box-sizing: border-box;
+}
+
+body
+{
+    font-family: Calibri, Arial, sans-serif;
+    margin: 0;
+    background-color: #050311 ;
+    color: white;
+}
+
+#container
+{
+    width: 100%;
+    margin: 0;
+}
+
+nav ul
+{
+    list-style-type: none;
+    display: flex;
+    padding:0.5;
+    margin:0;
+    flex-wrap:warp;
+    gap: 1rem;
+    background-color: #050311;
+    border-bottom: 2px solid white;
+
+}
+
+nav a
+{
+    color: red;
+    text-decoration: none;
+    padding: 0.4rem 0.8rem;
+    display: block;
+}
+
+nav a:hover
+{
+    background-color: red;
+    color: white;
+}
+
+nav a.active
+{
+    background-color: red;
+    color: white;
+}
+
+header {
+    background-color: #0A0729;
+    padding: 0.3rem 0.3rem 0.3rem 0.3rem;
+}
+
+.branding
+{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.75rem 0;
+}
+
+#LogoDiv
+{
+    display: flex;
+    align-items: center;
+}
+
+h1
+{
+    margin: 0;
+    flex:0.9;
+    font-size: 3.0rem;
+    font-weight: 700;
+    text-align: center;
+    text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.7);
+}
+
+.heroimg
+{
+    border-top: 2px solid white;
+    border-bottom: 2px solid white;
+}
+
+.heroimg img
+{
+    display: block;
+    width: 100%;
+    height: 70vh;
+}
+
+h2
+{
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 2rem;
+    font-weight: 700;
+    text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.7);
+}
+
+section > div
+{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2rem;
+    padding: 1.5rem 2rem;
+}
+
+section h2
+{
+    flex-basis: 100%;
+    margin-bottom: 0;
+}
+
+section p
+{
+    flex: 1;
+    min-width: 280px;
+    margin: 0;
+    line-height: 1.6;
+}
+
+section img
+{
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border: 2px solid white;
+}
+
+p
+{
+    margin: 1.5rem 0 0 0;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+footer
+{
+    background-color: #0A0729;
+    color: white;
+    text-align: center;
+    padding: 0.1rem 0;
+    border-top: 2px solid white;
+}
+
+.footerText
+{
+    margin: 0rem 0rem 2rem 0;
+    font-size: 2rem;
+    font-weight: bold;
+    text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.7);
+}
+
+.rights
+{
+    margin: 0;
+    font-size: 0.5rem;
+    font-weight: bold;
+    text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.7);
+}
+
+.socials
+{
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.contactHeader
+{
+        text-align: center;
+        margin-top: 2rem;
+        font-size: 2rem;
+        font-weight: 700;
+        text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.7);
+}
+
+legend
+{
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.7);
+}
+
+fieldset
+{
+    border: 2px solid white;
+    padding: 2rem;
+    margin: 1.5rem auto;
+    max-width: 400px;
+}
+
+label
+{
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+textarea
+{
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+}
+    
+.linkBox
+{
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background-color: #0A0729;
+    border: 1px solid #cccccc;
+}
+
+.linkBox p
+{
+    margin: 0.5rem 0;
+    text-align: center;
+    text-decoration: none;
+    list-style-type: none;
+    color: white;
+}
+
+.linkBox a
+{
+    color: white;
+    text-decoration: none;
+}
+
+.linkBox a:hover
+{
+    text-decoration: underline;
+}
+
+.galleryText
+{
+    text-align: center;
+}
+
+.scheduleIntro
+{
+    text-align: center;
+    padding: 2rem 1rem 1rem;
+}
+
+.scheduleIntro p
+{
+    margin: 1rem auto 0;
+    max-width: 700px;
+}
+
+.scheduleCalendar
+{
+    display: grid;
+    gap: 2rem;
+    width: min(1100px, 92%);
+    margin: 0 auto 2rem;
+}
+
+.monthSection h2
+{
+    margin: 0 0 1rem;
+    padding-left: 0.5rem;
+    border-left: 5px solid red;
+}
+
+.raceList
+{
+    display: grid;
+    gap: 1rem;
+}
+
+.raceCard
+{
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 1rem;
+    align-items: center;
+    padding: 1rem;
+    border: 2px solid white;
+    background-color: #0A0729;
+}
+
+.raceDate
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 110px;
+    padding: 0.75rem;
+    background-color: red;
+    color: white;
+    text-align: center;
+}
+
+.raceMonth
+{
+    font-size: 0.95rem;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+}
+
+.raceDays
+{
+    font-size: 2rem;
+    font-weight: bold;
+    line-height: 1.1;
+}
+
+.raceInfo h3
+{
+    margin: 0 0 0.6rem;
+    font-size: 1.5rem;
+}
+
+.raceInfo p
+{
+    margin: 0.35rem 0 0;
+    font-size: 1rem;
+    font-weight: normal;
+}
+
+.maingallery
+{
+    display:block;
+    object-fit: cover;
+    width: 100%;
+    align-items: center;
+    max-height: 700px;
+    max-width: 700px;
+    border: 2px solid white;
+    gap: 1rem;
+    margin: 1rem auto;
+}
+
+.imagerow
+{
+    display:grid;
+    gap:1rem;
+    grid-template-columns: repeat(3, 2fr);
+}
+
+.imagerow img
+{
+width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    cursor: pointer;
+    border: 2px solid white;
+    background-color: #0A0729;
+}
+
+.teamGrid img
+{
+    width:100%;
+    height:400px;
+    object-fit: cover;
+    display:block;
+}
+
+.teamGrid
+{
+    display: grid;
+    gap: 1.5rem;
+    padding: 2rem;
+}
+
+.teamCard
+{
+    display: grid;
+    grid-template-columns: 5fr 3fr;
+    gap: 1rem;
+    align-items: stretch;
+    padding: 1rem;
+    border: 2px solid white;
+    background-color: #0A0729;
+}
+
+.teamInfo
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.teamInfo h3
+{
+    margin: 0 0 0.75rem 0;
+    font-size: 1.6rem;
+}
+
+.teamInfo p
+{
+    margin: 0;
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
+
+.introResults
+{
+    text-align: center;
+    padding: 2rem 1rem 1rem;
+}
+
+.leaderBoard
+{
+    width: min(1000px, 92%);
+    margin: 0 auto 2rem;
+    padding: 1rem;
+    border: 2px solid white;
+    background-color: #0A0729;
+    overflow-x: auto;
+}
+
+.resultsTable
+{
+    width: 100%;
+    border-collapse: collapse;
+    color: white;
+}
+
+.resultsTable th,
+.resultsTable td
+{
+    padding: 0.9rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.resultsTable th
+{
+    background-color: red;
+    color: white;
+    font-size: 1rem;
+    letter-spacing: 0.05em;
+}
+
+.resultsTable tbody tr:nth-child(even)
+{
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.resultsTable tbody tr:hover
+{
+    background-color: rgba(255, 0, 0, 0.16);
+}
+
+@media (max-width: 768px)
+{
+    nav ul
+    {
+        justify-content: center;
+        gap: 0.5rem;
+        padding: 0.75rem 0.5rem;
+    }
+
+    nav li
+    {
+        flex: 1 1 140px;
+    }
+
+    nav a
+    {
+        text-align: center;
+        padding: 0.6rem;
+    }
+
+    .branding
+    {
+        flex-direction: column;
+        text-align: center;
+        padding: 1rem 0.5rem;
+    }
+
+    #LogoDiv img
+    {
+        width: 140px;
+        height: auto;
+    }
+
+    h1
+    {
+        font-size: 2rem;
+    }
+
+    .heroimg img
+    {
+        height: 40vh;
+        min-height: 220px;
+        object-fit: cover;
+    }
+
+    .teamCard
+    {
+        grid-template-columns: 1fr;
+    }
+
+    .resultsTable th,
+    .resultsTable td
+    {
+        padding: 0.7rem;
+        font-size: 0.95rem;
+    }
+
+    .maingallery
+    {
+        max-width: 92%;
+        max-height: 420px;
+    }
+
+    .raceCard
+    {
+        grid-template-columns: 1fr;
+    }
+
+    .raceDate
+    {
+        min-height: auto;
+    }
+
+    .raceInfo h3
+    {
+        font-size: 1.3rem;
+    }
+
+    .imagerow
+    {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 0 1rem 1.5rem;
+    }
+
+    .imagerow img
+    {
+        height: 160px;
+    }
+}
+
+@media (max-width: 480px)
+{
+    nav ul
+    {
+        flex-direction: column;
+        gap: 0.35rem;
+    }
+
+    nav li
+    {
+        width: 100%;
+    }
+
+    h1
+    {
+        font-size: 1.6rem;
+    }
+
+    .heroimg img
+    {
+        height: 28vh;
+        min-height: 180px;
+    }
+
+    .scheduleCalendar
+    {
+        width: 94%;
+    }
+
+    .raceDays
+    {
+        font-size: 1.6rem;
+    }
+
+    .imagerow
+    {
+        grid-template-columns: 1fr;
+    }
+
+    .imagerow img
+    {
+        height: auto;
+    }
+}
+
+

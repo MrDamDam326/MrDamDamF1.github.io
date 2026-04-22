@@ -1,0 +1,160 @@
+//Damian Godlewski
+// 17-4-26
+// Forumla 1 Contact
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Formula 1 Club - ContactsPage</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="container">
+        <header>
+            <div id="HeaderDiv">
+                    <nav>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="schedule.html">Schedule</a></li>
+                            <li><a href="results.html">Results</a></li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li><a href="teams.html">Teams</a></li>
+                            <li><a href="links.html">Useful Links</a></li>
+                            <li><a href="contact.html" class="active">Contact</a></li>
+                        </ul>
+                    </nav>
+                <div class="branding">
+                    <div id="LogoDiv">
+                        <a href="index.html"><img src="images/logo.png" alt="FormulaOneLogo" width="200" height="150"></a>
+                    </div>
+                    <h1>The Formula 1 Club</h1>
+                </div>
+            </div>
+        </header>
+
+        <div class ="heroimg">
+            <img src="images/hero.jpg" alt="Formula 1 banner">
+        </div>
+
+        <main>
+            <div class ="contactHeader">
+                <h2>Contact Us</h2>
+                <p>Use this form to contact the F1 Family today.</p>
+            </div>
+            <form action="http://rdwd.atspace.cc/response.php" method="post" onsubmit="return validateForm();">
+                <fieldset>
+                    <legend>Contact Application</legend>
+
+                    <label for="name">Name</label>
+                    <input type="text" name="name" id="name">
+                    <span class="error" id="nameError"></span>
+
+                    <label for="address">Address</label>
+                    <input type="text" name="address" id="address">
+
+                    <label for="mobile">Mobile</label>
+                    <input type="text" name="mobile" id="mobile">
+                    <span class="error" id="mobileError"></span>
+
+                    <label for="email1">Email</label>
+                    <input type="text" name="email1" id="email1">
+                    <span class="error" id="email1Error"></span>
+
+                    <label for="email2">Confirm Email</label>
+                    <input type="text" name="email2" id="email2">
+                    <span class="error" id="email2Error"></span>
+
+                    <label>Are you already a member of the F1 Club?</label>
+                    <label for="yes">Already a Member</label>
+                    <input type="radio" name="member" id="yes" value="yes">
+                    <label for="no">Not a Member</label>
+                    <input type="radio" name="member" id="no" value="no">
+                    <span class="error" id="memberError"></span>
+
+                    <label for="query">Do you have a query?</label>
+                    <textarea name="query" id="query" rows="5" cols="40"></textarea>
+                    <span class="error" id="queryError"></span>
+
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+                </fieldset>
+            </form>
+
+        </main>
+
+         <footer>
+        <div class="footerLogo"><img src="images/logo.png" alt="FormulaOneLogo" width="150" height="120"></div>
+        <div class="footerText"><p>The Formula 1 Club &copy; 2020</p></div>
+
+        <div class ="socials">
+            <a href="https://www.facebook.com/Formula1/"><img src="images/facebook.png" alt="Facebook Logo" width="40" height="40" target="_blank"></a>
+            <a href="https://twitter.com/F1"><img src="images/twitter.png" alt="Twitter Logo" width="40" height="40" target="_blank"></a>
+            <a href="https://www.instagram.com/f1/"><img src="images/instagram.png" alt="Instagram Logo" width="40" height="40" target="_blank"></a>
+        </div>
+
+        <div class="Rights">
+            <p>All rights reserved to Formula 1 &copy; 2003 . No content may be reproduced without permission.</p>
+        </div>
+
+    </footer>
+
+    </div>
+
+<script>
+function validateForm()
+{
+    let valid = true;
+    // Name Validation
+    let name = document.getElementById("name").value;
+    if(name == "")
+    {
+        document.getElementById("nameError").innerHTML = "Please enter your name";
+        valid = false;
+    }
+    // Mobile Validation
+    let mobile = document.getElementById("mobile").value;
+    let mobilePattern = /^\d{10}$/;
+    if(!mobilePattern.test(mobile))
+    {
+        document.getElementById("mobileError").innerHTML = "Please enter a valid mobile number";
+        valid = false;
+    }
+    // Email Validation
+    let email1 = document.getElementById("email1").value;
+    let email2 = document.getElementById("email2").value;
+    let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!emailPattern.test(email1))
+    {
+        document.getElementById("email1Error").innerHTML = "Please enter your email address";
+        valid = false;
+    }
+    if(email1 !== email2)
+    {
+        document.getElementById("email2Error").innerHTML = "Email addresses do not match";
+        valid = false;
+    }
+    // Member Validation
+    let memberYes = document.getElementById("yes").checked;
+    let memberNo = document.getElementById("no").checked;
+    if(!memberYes && !memberNo)
+    {
+        document.getElementById("memberError").innerHTML = "Please select if you are a member or not";
+        valid = false;
+    }
+    // Query Validation
+    let query = document.getElementById("query").value;
+    if(query == "")
+    {
+        document.getElementById("queryError").innerHTML = "Please enter your query";
+        valid = false;
+    }
+    return valid;
+
+
+}
+</script>
+
+    </body>
+</html>

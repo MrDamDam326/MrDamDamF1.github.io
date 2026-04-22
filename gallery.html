@@ -1,0 +1,83 @@
+//Damian Godlewski
+// 17-4-26
+// Forumla 1 Gallery
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Formula 1 Club - GalleryPage</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="container">
+        <header>
+            <div id="HeaderDiv">
+                    <nav>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="schedule.html">Schedule</a></li>
+                            <li><a href="results.html">Results</a></li>
+                            <li><a href="gallery.html" class ="active">Gallery</a></li>
+                            <li><a href="teams.html">Teams</a></li>
+                            <li><a href="links.html">Useful Links</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </nav>
+                <div class="branding">
+                    <div id="LogoDiv">
+                        <a href="index.html"><img src="images/logo.png" alt="FormulaOneLogo" width="200" height="150"></a>
+                    </div>
+                    <h1>The Formula 1 Club</h1>
+                </div>
+            </div>
+        </header>
+
+        <div class ="heroimg">
+            <img src="images/hero.jpg" alt="Formula 1 banner">
+        </div>
+    
+    <main>
+        <h1>View some of the photos taken from F1 Races and Teams!</h1>
+        <p class ="galleryText">Move your cursor over the photos to see them in full!</p>
+       
+        <img src="images/gallery1.jpg" alt="Forumla 1" id="mainGal" class="maingallery">
+
+
+        <div class="imagerow">
+            <img src="images/gallery1.jpg" alt="Formula image 1" onmouseover="changeImage('images/gallery1.jpg', 'Formula image 1')">
+            <img src="images/gallery2.jpg" alt="Formula image 2" onmouseover="changeImage('images/gallery2.jpg', 'Formula image 2')">
+            <img src="images/gallery3.jpg" alt="Formula image 3" onmouseover="changeImage('images/gallery3.jpg', 'Formula image 3')">
+            <img src="images/gallery4.jpg" alt="Formula image 4" onmouseover="changeImage('images/gallery4.jpg', 'Formula image 4')">
+            <img src="images/gallery5.jpg" alt="Formula image 5" onmouseover="changeImage('images/gallery5.jpg', 'Formula image 5')">
+            <img src="images/gallery6.jpg" alt="Formula image 6" onmouseover="changeImage('images/gallery6.jpg', 'Formula image 6')">
+        </div>
+    </main>
+
+    <footer>
+        <div class="footerLogo"><img src="images/logo.png" alt="FormulaOneLogo" width="150" height="120"></div>
+        <div class="footerText"><p>The Formula 1 Club &copy; 2020</p></div>
+
+        <div class ="socials">
+            <a href="https://www.facebook.com/Formula1/"><img src="images/facebook.png" alt="Facebook Logo" width="40" height="40" target="_blank"></a>
+            <a href="https://twitter.com/F1"><img src="images/twitter.png" alt="Twitter Logo" width="40" height="40" target="_blank"></a>
+            <a href="https://www.instagram.com/f1/"><img src="images/instagram.png" alt="Instagram Logo" width="40" height="40" target="_blank"></a>
+        </div>
+
+        <div class="Rights">
+            <p>All rights reserved to Formula 1 &copy; 2003 . No content may be reproduced without permission.</p>
+        </div>
+
+    </footer>
+
+    </div>
+
+    <script>
+        function changeImage(fileName, caption)
+        {
+            document.getElementById("mainGal").src = fileName;
+        }
+    </script>
+</body>
+</html>
